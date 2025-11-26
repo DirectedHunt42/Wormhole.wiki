@@ -10,12 +10,12 @@ No bloated software suites. No online upload. Just drop in a file, pick your tar
 
 ## 📋 Features
 
-- 🔄 **Documents** – TXT ↔ PDF ↔ DOCX ↔ HTML ↔ Markdown ↔ ODT ↔ RTF*  
+- 📄 **Documents** – TXT ↔ PDF ↔ DOCX ↔ HTML ↔ Markdown ↔ ODT ↔ RTF*  
 - 📽️ **Presentations** – PPTX ↔ ODP ↔ PDF ↔ TXT ↔ DOCX  
 - 🖼️ **Images** – JPG ↔ PNG ↔ WebP ↔ AVIF ↔ ICO (multi-size) ↔ BMP ↔ GIF ↔ TIFF  
 - 📦 **Archives** – ZIP ↔ 7Z ↔ TAR ↔ TAR.GZ (TGZ) ↔ TAR.BZ2 (TBZ2)  
 - 📊 **Spreadsheets** – XLSX ↔ CSV ↔ ODS  
-- 🔷 **3D Models** – OBJ ↔ STL ↔ PLY ↔ FBX ↔ GLB**  
+- 🧊 **3D Models** – OBJ ↔ STL ↔ PLY ↔ FBX ↔ GLB**  
 - 🎵 **Media (Audio/Video)** – MP3 ↔ WAV ↔ OGG ↔ FLAC ↔ AAC ↔ M4A ↔ MP4 ↔ AVI ↔ MKV ↔ MOV*** (including audio extraction)  
 - 🔔 Built-in automatic update checker (downloads latest installer)  
 - ⚡ Fast, local conversions – no internet required for core functionality  
@@ -73,7 +73,7 @@ Click any category to open its dedicated converter.
 
 A smooth indeterminate/determinate progress bar shows conversion status.
 
-### 🔄 Docs Converter
+### 📄 Docs Converter
 **Supported formats**: TXT, PDF, DOCX, HTML, MD, ODT, RTF (if Pandoc or striprtf available)  
 → TXT, DOCX, HTML, MD, ODT, RTF (Pandoc required for RTF output)
 
@@ -96,7 +96,7 @@ Convert any supported archive to any other by full extraction + re-compression. 
 ### 📊 Spreadsheets Converter
 XLSX ↔ CSV ↔ ODS – full cell data preserved (formulas become static values).
 
-### 🔷 3D Model Converter
+### 🧊 3D Model Converter
 trimesh is bundled – simply load any supported mesh format and export to any other. Extremely fast and reliable.
 
 ### 🎵 Media Converter

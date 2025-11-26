@@ -6,7 +6,7 @@ No bloated software suites. No online upload. Just drop in a file, pick your tar
 
 © 2025 Nova Foundry
 
-[Official Website](https://novafoundry.ca/wormhole) • [Support Nova Foundry ☕](https://buymeacoffee.com/novafoundry) • [GitHub Repository](https://github.com/DirectedHunt42/Wormhole)
+[Official Website](https://novafoundry.ca) • [Support Nova Foundry ☕](https://buymeacoffee.com/novafoundry)
 
 ## 📋 Features
 
@@ -21,11 +21,11 @@ No bloated software suites. No online upload. Just drop in a file, pick your tar
 - ⚡ Fast, local conversions – no internet required for core functionality  
 - 🪶 Lightweight
 
->    *Full formatting preserved with Pandoc
->
->    **Requires trimesh library (bundled)
->
->    ***Requires FFmpeg in PATH
+    >    *Full formatting preserved with Pandoc
+    >
+    >    **Requires trimesh library (bundled)
+    >
+    >    ***Requires FFmpeg in PATH
 
 ## 🔧 Automatic Dependency Management
 
